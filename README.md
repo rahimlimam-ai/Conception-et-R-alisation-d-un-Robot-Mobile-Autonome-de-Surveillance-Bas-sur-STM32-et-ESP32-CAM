@@ -1,0 +1,2 @@
+# Conception-et-R-alisation-d-un-Robot-Mobile-Autonome-de-Surveillance-Bas-sur-STM32-et-ESP32-CAM
+Robot mobile autonome de surveillance basé sur STM32 et ESP32-CAM avec contrôle Web, streaming vidéo en temps réel, évitement d’obstacles et détection du vide. Le système combine navigation autonome, communication Wi-Fi et surveillance à distance pour les environnements dangereux et les applications de sécurité.
